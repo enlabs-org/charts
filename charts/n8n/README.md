@@ -216,6 +216,7 @@ The chart itself does **not** copy data from ephemeral storage into the new PVC 
 | `ingress.clusterIssuer` | Certificate issuer | `letsencrypt` |
 | `ingress.tlsSecretName` | Custom TLS secret name | `""` |
 | `ingress.whitelistSourceRange` | IP whitelist for access restriction | `null` |
+| `ingress.proxyBodySize` | Max request body size (`nginx.ingress.kubernetes.io/proxy-body-size`), e.g. `50m` | `""` |
 
 ### Security Context
 

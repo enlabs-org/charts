@@ -94,3 +94,4 @@ ingress:
   clusterIssuer: 'letsencrypt'
   tlsSecretName: ''
   whitelistSourceRange: null # Allow all IPs, adjust as necessary
+  proxyBodySize: '' # max request body size (nginx proxy-body-size), e.g. '50m'; empty = ingress default

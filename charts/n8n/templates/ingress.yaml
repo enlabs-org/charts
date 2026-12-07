@@ -12,6 +12,9 @@ metadata:
     {{ if .Values.ingress.whitelistSourceRange }}
     nginx.ingress.kubernetes.io/whitelist-source-range: {{ .Values.ingress.whitelistSourceRange | quote }}
     {{ end }}
+    {{ if .Values.ingress.proxyBodySize }}
+    nginx.ingress.kubernetes.io/proxy-body-size: {{ .Values.ingress.proxyBodySize | quote }}
+    {{ end }}
 spec:
   ingressClassName: nginx
   {{ if .Values.ingress.tls }}
