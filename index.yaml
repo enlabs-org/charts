@@ -217,6 +217,15 @@ entries:
   n8n:
   - apiVersion: v1
     appVersion: latest
+    created: "2026-12-08T08:55:33.939277571Z"
+    description: Helm Chart for installing self-hosted n8n workflow automation tool
+    digest: 7b34833285af2f4a6935291acd152e5a5d41a9399f94fe5a0ebc0b2221cf6158
+    name: n8n
+    urls:
+    - https://github.com/enlabs-org/charts/releases/download/n8n-1.5.0/n8n-1.5.0.tgz
+    version: 1.5.0
+  - apiVersion: v1
+    appVersion: latest
     created: "2026-12-07T14:33:51.800736632Z"
     description: Helm Chart for installing self-hosted n8n workflow automation tool
     digest: c5366c22d2d4e14190128f20b70e3d4c6e6636120d15d70de78ead002439f96b
@@ -565,4 +574,4 @@ entries:
     urls:
     - https://github.com/enlabs-org/charts/releases/download/stable-app-1.0.0-rc/stable-app-1.0.0-rc.tgz
     version: 1.0.0-rc
-generated: "2026-12-07T14:33:51.801099354Z"
+generated: "2026-12-08T08:55:33.939732884Z"
