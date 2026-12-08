@@ -95,3 +95,4 @@ ingress:
   tlsSecretName: ''
   whitelistSourceRange: null # Allow all IPs, adjust as necessary
   proxyBodySize: '' # max request body size (nginx proxy-body-size), e.g. '50m'; empty = ingress default
+  proxyReadTimeout: '' # seconds nginx waits for n8n's response (proxy-read-timeout + proxy-send-timeout), e.g. '900' for long synchronous webhooks; empty = ingress default (60 s)

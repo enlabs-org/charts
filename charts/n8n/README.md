@@ -217,6 +217,7 @@ The chart itself does **not** copy data from ephemeral storage into the new PVC 
 | `ingress.tlsSecretName` | Custom TLS secret name | `""` |
 | `ingress.whitelistSourceRange` | IP whitelist for access restriction | `null` |
 | `ingress.proxyBodySize` | Max request body size (`nginx.ingress.kubernetes.io/proxy-body-size`), e.g. `50m` | `""` |
+| `ingress.proxyReadTimeout` | Seconds nginx waits for the response (`proxy-read-timeout` and `proxy-send-timeout`), e.g. `900` for webhooks that respond after a long run; empty = ingress default (60 s) | `""` |
 
 ### Security Context
 
