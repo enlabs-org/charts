@@ -467,6 +467,7 @@ CronJobs are scheduled executions:
 | `cronJobs[].image` | Container image | Uses global.image |
 | `cronJobs[].command` | Command to execute | Required |
 | `cronJobs[].concurrencyPolicy` | Concurrency policy | `Forbid` |
+| `cronJobs[].suspend` | `true` keeps the CronJob but schedules no new runs (it can still be run manually with `kubectl create job --from=cronjob/<name>`) | Not set |
 | `cronJobs[].restartPolicy` | Restart policy | `OnFailure` |
 | `cronJobs[].backoffLimit` | Retry limit (`0` disables retries) | `3` |
 | `cronJobs[].activeDeadlineSeconds` | Max job runtime in seconds, then the pod is killed | Not set |

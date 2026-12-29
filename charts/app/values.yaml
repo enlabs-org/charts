@@ -267,6 +267,7 @@ jobs: []
 #       backoffLimit: 3                # 0 = no retries
 #       activeDeadlineSeconds: 600     # optional, kill the job after N seconds
 #       concurrencyPolicy: Forbid
+#       suspend: true                  # optional, keep the CronJob but do not schedule new runs
 #       timezone: "UTC"                # override global.timezone
 #       resources:
 #         requests:
