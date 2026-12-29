@@ -17,6 +17,10 @@ spec:
   timeZone: {{ $timezone | quote }}
   {{- end }}
   concurrencyPolicy: {{ .concurrencyPolicy | default "Forbid" }}
+  {{- /* nil check instead of with: an explicit suspend: false must be rendered */}}
+  {{- if not (kindIs "invalid" .suspend) }}
+  suspend: {{ .suspend }}
+  {{- end }}
   jobTemplate:
     spec:
       {{- /* hasKey instead of default: backoffLimit: 0 (no retries) is a valid value */}}

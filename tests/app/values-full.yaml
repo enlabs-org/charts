@@ -208,3 +208,9 @@ cronJobs:
     restartPolicy: Never
     backoffLimit: 0
     activeDeadlineSeconds: 3600
+
+  - name: backfill
+    schedule: "0 0 1 1 *"
+    image: "myapp-worker:v1.0.0"
+    command: "php artisan backfill"
+    suspend: true
